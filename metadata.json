@@ -1,0 +1,5 @@
+{
+  "name": "AI 短剧制作助手",
+  "description": "手机优先的极简对话式 AI 短剧制作助手，支持任务下达、进度查看、媒体预览和工作流编排。",
+  "requestFramePermissions": []
+}
